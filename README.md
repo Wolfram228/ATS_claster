@@ -18,7 +18,7 @@
 ## Архитектура
 
 ```text
-АТС (XLS) > fetch_data > PostgreSQL > Django+DRF (gunicorn) > Vue 3 (браузер) < Open-Meteo
+АТС (XLS) > fetch_data > PostgreSQL > Django + DRF (gunicorn) > Vue 3 (браузер) < Open-Meteo
 ```
 
 Статистика, корреляции, прогноз и формирование Excel выполняются в браузере; сервер отвечает за хранение, загрузку данных и доступ.
